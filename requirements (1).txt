@@ -1,0 +1,7 @@
+aiogram>=3.25
+kurigram>=2.2.27
+tgcrypto
+py-tgcalls
+cryptography
+python-dotenv
+qrcode[pil]
