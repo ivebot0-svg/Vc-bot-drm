@@ -116,7 +116,7 @@ def _parse_ids(raw: str) -> list:
 # ╔═══════════════════════════════════════════════════════════════════════╗
 # ║  👇 এখানে সরাসরি আপনার তথ্য বসান (এখন আর Variables/ENV লাগবে না)        ║
 # ╚═══════════════════════════════════════════════════════════════════════╝
-BOT_TOKEN_VALUE   = "9104788711:AAHIXyL8JOlLdD-53lcrwcpN7kfL4n2jhRQ"                 # BotFather থেকে পাওয়া টোকেন, যেমন "123456:ABC-DEF..."
+BOT_TOKEN_VALUE   = "9104788711:AAGfeSCW1nG8_28k8NE-AcXYhaFtwjnjMM4"                 # BotFather থেকে পাওয়া টোকেন, যেমন "123456:ABC-DEF..."
 OWNER_ID_VALUE    = "6827229313,6957867422"                 # আপনার Telegram ID, যেমন "123456789"  (একাধিক: "123456789,987654321")
 API_ID_VALUE      = 37185438                  # my.telegram.org থেকে API ID (শুধু সংখ্যা), যেমন 1234567
 API_HASH_VALUE    = "76c5b58c6d2c72109d8d2e8bb39c4d7f"                 # my.telegram.org থেকে API HASH, যেমন "0123456789abcdef0123456789abcdef"
